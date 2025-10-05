@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nome": "Atacadão",
+        "data": "04/10/2025 23:53",
+        "itens": [
+            {
+                "nome": "arroz",
+                "quantidade": 2,
+                "preco_unitario": 25
+            },
+            {
+                "nome": "xampu",
+                "quantidade": 1,
+                "preco_unitario": 36.2
+            }
+        ],
+        "total": 86.2
+    },
+    {
+        "id": 2,
+        "nome": "Atacadão",
+        "data": "04/10/2025 23:54",
+        "itens": [
+            {
+                "nome": "xampu",
+                "quantidade": 1,
+                "preco_unitario": 21.5
+            },
+            {
+                "nome": "feijão",
+                "quantidade": 1,
+                "preco_unitario": 12
+            }
+        ],
+        "total": 33.5
+    }
+]

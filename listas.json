@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:36",
+        "itens": [
+            {
+                "nome": "arroz",
+                "quantidade": 4,
+                "preco_unitario": 20
+            },
+            {
+                "nome": "shampoo",
+                "quantidade": 2,
+                "preco_unitario": 25
+            }
+        ],
+        "total": 130
+    },
+    {
+        "id": 2,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:37",
+        "itens": [
+            {
+                "nome": "arroz",
+                "quantidade": 2,
+                "preco_unitario": 22.3
+            }
+        ],
+        "total": 44.6
+    },
+    {
+        "id": 3,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:42",
+        "itens": [
+            {
+                "nome": "Arroz",
+                "quantidade": 3,
+                "preco_unitario": 25
+            },
+            {
+                "nome": "shampoo",
+                "quantidade": 2,
+                "preco_unitario": 25.5
+            }
+        ],
+        "total": 126.0
+    },
+    {
+        "id": 4,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:46",
+        "itens": [
+            {
+                "nome": "arroz",
+                "quantidade": 2,
+                "preco_unitario": 25
+            },
+            {
+                "nome": "azeitona",
+                "quantidade": 1,
+                "preco_unitario": 12.5
+            }
+        ],
+        "total": 62.5
+    },
+    {
+        "id": 5,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:47",
+        "itens": [
+            {
+                "nome": "azeitona",
+                "quantidade": 2,
+                "preco_unitario": 12.5
+            },
+            {
+                "nome": "shampoo",
+                "quantidade": 1,
+                "preco_unitario": 25.5
+            }
+        ],
+        "total": 50.5
+    },
+    {
+        "id": 6,
+        "nome": "Atacadão",
+        "data": "2025-10-04 15:52",
+        "itens": [
+            {
+                "nome": "Arroz",
+                "quantidade": 1,
+                "preco_unitario": 23.075
+            }
+        ],
+        "total": 23.075
+    }
+]
